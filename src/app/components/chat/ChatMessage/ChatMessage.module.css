@@ -1,0 +1,6 @@
+.message {
+  color: var(--color-heading);
+  background-color: var(--color-bg-secondary);
+  padding: calc(var(--spacing) * 2);
+  border-radius: var(--radius);
+}

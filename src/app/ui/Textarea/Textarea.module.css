@@ -1,0 +1,23 @@
+.section {
+  display: flex;
+  background-color: var(--color-input);
+  border: var(--border);
+  border-radius: var(--radius);
+  transition: all 0.2s ease;
+
+  &.multiLine {
+    flex-direction: column;
+  }
+
+  &:focus-within {
+    border-color: var(--color-heading);
+  }
+
+  .textarea {
+    padding: calc(var(--spacing) * 2);
+    color: var(--color-heading);
+    line-height: 1.5;
+    border-radius: var(--radius) 0 0 var(--radius);
+    transition: all 0.2s ease;
+  }
+}

@@ -1,0 +1,62 @@
+:root {
+  /* fontSize */
+  --fontSize-xs: 12px;
+  --fontSize-sm: 14px;
+  --fontSize-md: 16px;
+  --fontSize-lg: 18px;
+  --fontSize-xl: 20px;
+  --fontSize-2xl: 24px;
+  --fontSize-3xl: 30px;
+  --fontSize-4xl: 36px;
+
+  /* fontWeight */
+  --fontWeight-normal: 400;
+  --fontWeight-medium: 500;
+  --fontWeight-semibold: 600;
+  --fontWeight-bold: 700;
+
+  /* fontFamily */
+  --fontFamily-base: Inter, system-ui, -apple-system, sans-serif;
+  --fontFamily-heading: Inter, system-ui, -apple-system, sans-serif;
+  --fontFamily-mono: Fira Code, ui-monospace, monospace;
+
+  /* lineHeight */
+  --lineHeight-tight: 1.25;
+  --lineHeight-normal: 1.5;
+  --lineHeight-relaxed: 1.75;
+
+  /* letterSpacing */
+  --letterSpacing-tight: -0.025em;
+  --letterSpacing-normal: 0;
+  --letterSpacing-wide: 0.025em;
+
+  /* spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* radius */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 24px;
+  --radius-full: 9999px;
+
+  /* color */
+  --color-dark-50: #fafafa;
+  --color-dark-100: #f5f5f5;
+  --color-dark-200: #e6e6e6;
+  --color-dark-300: #d3d3d3;
+  --color-dark-400: #a3a3a3;
+  --color-dark-500: #707070;
+  --color-dark-600: #535353;
+  --color-dark-700: #404040;
+  --color-dark-800: #272727;
+  --color-dark-900: #1a1a1a;
+  --color-dark-950: #0b0b0b;
+}

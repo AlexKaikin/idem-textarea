@@ -1,0 +1,21 @@
+@import url("./_animation.css");
+@import url("./_variables.css");
+@import url("./_themes.css");
+@import url("./_cleaner.css");
+
+html,
+body {
+  height: 100vh;
+  max-width: 100vw;
+  min-width: 360px;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--color-text);
+  background: var(--color-bg);
+  font-family: var(--font-text, "Inter", "system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", sans-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: 0.5px;
+}
